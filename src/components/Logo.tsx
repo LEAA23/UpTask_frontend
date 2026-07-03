@@ -1,7 +1,7 @@
 
 const Logo = () => {
   return (
-    <img src="../../public/logo.svg" alt="Logotipo Uptask"/>
+    <img src="./public/logo.svg" alt="Logotipo Uptask"/>
   )
 }
 
